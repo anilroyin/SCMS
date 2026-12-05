@@ -84,7 +84,7 @@ function Fees() {
           : ""
 
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/fees?billingMonth=${billingMonth}${teacherQuery}`,
+        `https://scms-backend-us.onrender.com/api/fees?billingMonth=${billingMonth}${teacherQuery}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -114,7 +114,7 @@ function Fees() {
           : ""
 
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/fees/summary?billingMonth=${billingMonth}${teacherQuery}`,
+        `https://scms-backend-us.onrender.com/api/fees/summary?billingMonth=${billingMonth}${teacherQuery}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -139,7 +139,7 @@ function Fees() {
   const fetchTeachers = async () => {
     try {
       const response = await fetch(
-        "https://scms-backend-uhfo.onrender.com/api/teachers",
+        "https://scms-backend-us.onrender.com/api/teachers",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -180,7 +180,7 @@ function Fees() {
       setMessage("")
 
       const response = await fetch(
-        "https://scms-backend-uhfo.onrender.com/api/fees/generate",
+        "https://scms-backend-us.onrender.com/api/fees/generate",
         {
           method: "POST",
           headers: {

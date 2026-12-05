@@ -62,8 +62,8 @@ function Sidebar() {
 
       const endpoint =
         user.role === "admin"
-          ? "https://scms-backend-uhfo.onrender.com/api/notifications/logs"
-          : "https://scms-backend-uhfo.onrender.com/api/notifications/me"
+          ? "https://scms-backend-us.onrender.com/api/notifications/logs"
+          : "https://scms-backend-us.onrender.com/api/notifications/me"
 
       const response = await fetch(endpoint, {
         headers: {
@@ -107,7 +107,7 @@ function Sidebar() {
 
       try {
         const response = await fetch(
-          "https://scms-backend-uhfo.onrender.com/api/auth/me",
+          "https://scms-backend-us.onrender.com/api/auth/me",
           {
             headers: {
               Authorization: `Bearer ${token}`

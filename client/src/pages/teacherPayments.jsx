@@ -71,7 +71,7 @@ function TeacherPayments() {
       setMessage("")
 
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/teacher-payments?billingMonth=${billingMonth}`,
+        `https://scms-backend-us.onrender.com/api/teacher-payments?billingMonth=${billingMonth}`,
         {
           headers: {
             Authorization: `Bearer ${token}`

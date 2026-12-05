@@ -48,7 +48,7 @@ function ResetPassword() {
 
     try {
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/auth/reset-password/${token}`,
+        `https://scms-backend-us.onrender.com/api/auth/reset-password/${token}`,
         {
           method: "POST",
           headers: {

@@ -38,7 +38,7 @@ function TeacherEarnings() {
 
       try {
         const response = await fetch(
-          `https://scms-backend-uhfo.onrender.com/api/teacher-earnings/me?billingMonth=${billingMonth}`,
+          `https://scms-backend-us.onrender.com/api/teacher-earnings/me?billingMonth=${billingMonth}`,
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -75,7 +75,7 @@ function TeacherEarnings() {
 
       try {
         const response = await fetch(
-          `https://scms-backend-uhfo.onrender.com/api/expenses/my-contributions?month=${billingMonth}`,
+          `https://scms-backend-us.onrender.com/api/expenses/my-contributions?month=${billingMonth}`,
           {
             headers: {
               Authorization: `Bearer ${token}`

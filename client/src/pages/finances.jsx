@@ -15,7 +15,7 @@ import {
 import Sidebar from "../components/sidebar"
 import "./finances.css"
 
-const API = "https://scms-backend-uhfo.onrender.com/api"
+const API = "https://scms-backend-us.onrender.com/api"
 const SESSION_START = "2026-04"
 
 const money = value =>

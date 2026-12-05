@@ -37,7 +37,7 @@ function AddSubject() {
 
     try {
       const response = await fetch(
-        "https://scms-backend-uhfo.onrender.com/api/subjects",
+        "https://scms-backend-us.onrender.com/api/subjects",
         {
           method: "POST",
           headers: {

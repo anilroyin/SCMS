@@ -33,7 +33,7 @@ import {
 import Sidebar from "../components/sidebar"
 import "./reports.css"
 
-const API = "https://scms-backend-uhfo.onrender.com/api"
+const API = "https://scms-backend-us.onrender.com/api"
 
 const CHART_COLORS = {
   primary: "#0D9488",

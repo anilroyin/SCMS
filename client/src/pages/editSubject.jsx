@@ -28,7 +28,7 @@ function EditSubject() {
 
       try {
         const response = await fetch(
-          `https://scms-backend-uhfo.onrender.com/api/subjects/${id}`,
+          `https://scms-backend-us.onrender.com/api/subjects/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -81,7 +81,7 @@ function EditSubject() {
 
     try {
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/subjects/${id}`,
+        `https://scms-backend-us.onrender.com/api/subjects/${id}`,
         {
           method: "PUT",
           headers: {

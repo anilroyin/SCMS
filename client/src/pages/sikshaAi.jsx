@@ -22,7 +22,7 @@ import {
 } from "lucide-react"
 
 
-const API_URL = "https://scms-backend-uhfo.onrender.com/api/ai/chat";
+const API_URL = "https://scms-backend-us.onrender.com/api/ai/chat";
 // Role-specific welcome content and suggested questions
 const roleContent = {
   admin: {
@@ -144,7 +144,7 @@ function SikshaAI() {
 
       try {
         const response = await fetch(
-          "https://scms-backend-uhfo.onrender.com/api/auth/me",
+          "https://scms-backend-us.onrender.com/api/auth/me",
           {
             headers: {
               Authorization: `Bearer ${token}`

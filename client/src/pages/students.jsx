@@ -39,7 +39,7 @@ function Students() {
 
       try {
         const userResponse = await fetch(
-          "https://scms-backend-uhfo.onrender.com/api/auth/me",
+          "https://scms-backend-us.onrender.com/api/auth/me",
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -60,8 +60,8 @@ function Students() {
 
         const studentsUrl =
           userData.user.role === "teacher"
-            ? "https://scms-backend-uhfo.onrender.com/api/teachers/me/students"
-            : "https://scms-backend-uhfo.onrender.com/api/students"
+            ? "https://scms-backend-us.onrender.com/api/teachers/me/students"
+            : "https://scms-backend-us.onrender.com/api/students"
 
         const response = await fetch(studentsUrl, {
           headers: {

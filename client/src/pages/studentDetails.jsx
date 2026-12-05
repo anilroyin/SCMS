@@ -45,8 +45,8 @@ function StudentDetails() {
 
     try {
       const url = isStudentProfile
-        ? "https://scms-backend-uhfo.onrender.com/api/students/me"
-        : `https://scms-backend-uhfo.onrender.com/api/students/${id}`
+        ? "https://scms-backend-us.onrender.com/api/students/me"
+        : `https://scms-backend-us.onrender.com/api/students/${id}`
 
       const response = await fetch(url, {
         headers: {
@@ -86,7 +86,7 @@ function StudentDetails() {
         const [subjectsResponse, teachersResponse] =
           await Promise.all([
             fetch(
-              "https://scms-backend-uhfo.onrender.com/api/subjects",
+              "https://scms-backend-us.onrender.com/api/subjects",
               {
                 headers: {
                   Authorization: `Bearer ${token}`
@@ -94,7 +94,7 @@ function StudentDetails() {
               }
             ),
             fetch(
-              "https://scms-backend-uhfo.onrender.com/api/teachers",
+              "https://scms-backend-us.onrender.com/api/teachers",
               {
                 headers: {
                   Authorization: `Bearer ${token}`
@@ -156,7 +156,7 @@ function StudentDetails() {
 
     try {
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/students/${id}/status`,
+        `https://scms-backend-us.onrender.com/api/students/${id}/status`,
         {
           method: "PUT",
           headers: {
@@ -197,7 +197,7 @@ function StudentDetails() {
 
     try {
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/students/${id}/subjects`,
+        `https://scms-backend-us.onrender.com/api/students/${id}/subjects`,
         {
           method: "POST",
           headers: {
@@ -254,7 +254,7 @@ function StudentDetails() {
 
     try {
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/students/${id}/subjects/${subjectId}`,
+        `https://scms-backend-us.onrender.com/api/students/${id}/subjects/${subjectId}`,
         {
           method: "DELETE",
           headers: {

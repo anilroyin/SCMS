@@ -26,8 +26,8 @@ function TeacherDetails() {
 
       try {
         const url = isTeacherProfile
-          ? "https://scms-backend-uhfo.onrender.com/api/teachers/me"
-          : `https://scms-backend-uhfo.onrender.com/api/teachers/${id}`
+          ? "https://scms-backend-us.onrender.com/api/teachers/me"
+          : `https://scms-backend-us.onrender.com/api/teachers/${id}`
 
         const response = await fetch(url, {
           headers: {

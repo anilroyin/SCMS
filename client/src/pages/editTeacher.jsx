@@ -38,7 +38,7 @@ function EditTeacher() {
         const [teacherResponse, subjectsResponse] =
           await Promise.all([
             fetch(
-              `https://scms-backend-uhfo.onrender.com/api/teachers/${id}`,
+              `https://scms-backend-us.onrender.com/api/teachers/${id}`,
               {
                 headers: {
                   Authorization: `Bearer ${token}`
@@ -46,7 +46,7 @@ function EditTeacher() {
               }
             ),
             fetch(
-              "https://scms-backend-uhfo.onrender.com/api/subjects",
+              "https://scms-backend-us.onrender.com/api/subjects",
               {
                 headers: {
                   Authorization: `Bearer ${token}`
@@ -128,7 +128,7 @@ function EditTeacher() {
 
     try {
       const response = await fetch(
-        `https://scms-backend-uhfo.onrender.com/api/teachers/${id}`,
+        `https://scms-backend-us.onrender.com/api/teachers/${id}`,
         {
           method: "PUT",
           headers: {

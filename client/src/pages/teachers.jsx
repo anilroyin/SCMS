@@ -34,7 +34,7 @@ function Teachers() {
 
       try {
         const response = await fetch(
-          "https://scms-backend-uhfo.onrender.com/api/teachers",
+          "https://scms-backend-us.onrender.com/api/teachers",
           {
             headers: {
               Authorization: `Bearer ${token}`

@@ -36,7 +36,7 @@ function AddSchedule() {
         const [subjectsResponse, teachersResponse] =
           await Promise.all([
             fetch(
-              "https://scms-backend-uhfo.onrender.com/api/subjects",
+              "https://scms-backend-us.onrender.com/api/subjects",
               {
                 headers: {
                   Authorization: `Bearer ${token}`
@@ -44,7 +44,7 @@ function AddSchedule() {
               }
             ),
             fetch(
-              "https://scms-backend-uhfo.onrender.com/api/teachers",
+              "https://scms-backend-us.onrender.com/api/teachers",
               {
                 headers: {
                   Authorization: `Bearer ${token}`
@@ -122,7 +122,7 @@ function AddSchedule() {
       setSaving(true)
 
       const response = await fetch(
-        "https://scms-backend-uhfo.onrender.com/api/schedules",
+        "https://scms-backend-us.onrender.com/api/schedules",
         {
           method: "POST",
           headers: {
