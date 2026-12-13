@@ -36,11 +36,11 @@ const roleContent = {
       },
       {
         icon: Wallet,
-        text: "Show me the November 2026 fee summary."
+        text: "Show me this month's fee summary."
       },
       {
         icon: GraduationCap,
-        text: "Show the November teacher-wise earnings."
+        text: "Show this month's teacher-wise earnings."
       },
       {
         icon: CalendarDays,
