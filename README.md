@@ -367,7 +367,7 @@ The backend requires configuration values for the database connection, authentic
 The following is an example of the basic backend configuration:
 
 ```env
-PORT=5000
+PORT=3000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 ```
@@ -384,7 +384,7 @@ Open a terminal in the project directory and run:
 
 ```bash
 cd server
-npm run dev
+npm start
 ```
 
 ### 6. Start the Frontend
