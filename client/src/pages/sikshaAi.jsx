@@ -64,7 +64,7 @@ const roleContent = {
       },
       {
         icon: Wallet,
-        text: "Show my November 2026 earnings."
+        text: "Show my current month's earnings."
       },
       {
         icon: BookOpen,
