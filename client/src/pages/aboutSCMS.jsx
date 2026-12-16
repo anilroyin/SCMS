@@ -92,8 +92,8 @@ function AboutSCMS() {
 
             <article className="about-scms-feature">
               <Headset size={23} />
-              <h3>Chatbot Help &amp; Support</h3>
-              <p>Assistance for students</p>
+              <h3>AI-Powered Assistance</h3>
+              <p>Role-based support for all users.</p>
             </article>
 
             <article className="about-scms-feature">
